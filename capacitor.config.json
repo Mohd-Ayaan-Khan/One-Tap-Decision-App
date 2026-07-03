@@ -1,0 +1,16 @@
+{
+  "appId": "com.onetapdecision.app",
+  "appName": "One Tap Decision",
+  "webDir": "public",
+  "server": {
+    "url": "https://your-production-domain.com",
+    "cleartext": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1200,
+      "backgroundColor": "#f7f3ec",
+      "showSpinner": false
+    }
+  }
+}
