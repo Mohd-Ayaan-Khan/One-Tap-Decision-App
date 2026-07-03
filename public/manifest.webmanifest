@@ -1,0 +1,9 @@
+{
+  "name": "One Tap Decision",
+  "short_name": "One Tap",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f3ec",
+  "theme_color": "#1f7a6b",
+  "icons": []
+}
